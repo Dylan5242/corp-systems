@@ -1,11 +1,13 @@
-﻿// practice-1.cpp : Этот файл содержит функцию "main". Здесь начинается и заканчивается выполнение программы.
+﻿// practice_1.cpp : Этот файл содержит функцию "main". Здесь начинается и заканчивается выполнение программы.
 //
 
 #include <iostream>
+#include "HelloWorld.h"
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    printHellowWorld();
+    return 0;
 }
 
 // Запуск программы: CTRL+F5 или меню "Отладка" > "Запуск без отладки"
